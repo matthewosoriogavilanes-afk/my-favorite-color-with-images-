@@ -1,0 +1,12 @@
+/*Makes the background color and different font for title*/
+body{
+    background-color: forestgreen;
+    font-family: 'Courier New', monospace;
+    
+}
+/*Changes the font color for heading 1*/
+h1{color: darkgoldenrod;font-size:  30px;}
+/* Changes the font color for heading 2 along with font and font px */
+    h2{color:brown;font-size:  21px; font-family:Verdana, Geneva, Tahoma, sans-serif } 
+/* Changes the paragraph font color, font, and font px*/
+    p1{color:bisque; font-size:  15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
